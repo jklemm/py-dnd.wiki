@@ -24,8 +24,10 @@ O Personagem consiste dos seguintes atributos:
 
 A raça do personagem trará diversas vantagens raciais a seu herói.
 
-- `Humano`:
-- `Elfo`:
+- `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
++2 num valor de atributo à escolha do jogador
+
+- `Elfo`: 
 - `Halfling`:
 - `Draconato`:
 
