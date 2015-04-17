@@ -4,25 +4,36 @@ I'll write the specs and roadmad of the project here.
 
 ### Personagem
 
-Possui os seguintes atributos:
+O Personagem consiste dos seguintes atributos:
 
-- Força:
-- Destreza:
-- Constituição:
-- Sabedoria:
-- Inteligência:
-- Carisma:
+#### Valores de Atributos
 
-### Raças
+- `Força`: Indica a potência física do personagem. É importante para a maioria dos personagens que se engaja diretamente em combate.
 
-- Humano:
-- Elfo:
-- Halfling:
-- Draconato:
+- `Constituição`: Representa a saúde, vigor e energia vital do personagem.  Qualquer personagem se beneficia de um alto valor de Constituição.
+
+- `Destreza`: Representa a coordenação, a pontaria, a agilidade, os reflexos e o equilíbrio do personagem.
+
+- `Inteligência`: Define a velocidade de aprendizado e raciocínio do personagem.
+
+- `Sabedoria`: Representa o bom senso, a percepção, a disciplina e a empatia do personagem.  O valor de Sabedoria é utilizado para perceber detalhes, pressentir ameaças e analisar as outras pessoas.
+
+- `Carisma`: Demonstra a força da personalidade, da persuasão, da liderança e da atração física do personagem.
+
+### Raça
+
+A raça do personagem trará diversas vantagens raciais a seu herói.
+
+- `Humano`:
+- `Elfo`:
+- `Halfling`:
+- `Draconato`:
 
 ### Classes
 
-- Guerreiro:
-- Arqueiro:
-- Ladino: 
-- Mago:
+A classe do personagem representa o treinamento ou profissão do personagem e é sua maior fonte de habilidades.
+
+- `Guerreiro`:
+- `Patrulheiro`:
+- `Ladino`: 
+- `Mago`:
