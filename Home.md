@@ -24,27 +24,27 @@ O Personagem consiste dos seguintes atributos:
 
 A raça do personagem trará diversas vantagens raciais a seu herói.
 
-- `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
+- `Draconato`: Guerreiros orgulhosos e honrados, nascidos do sangue de um deus dragão ancestral.
+> +2 em Força, +2 em Carisma
 
-    +2 num valor de atributo à escolha do jogador
+- `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
+> +2 num valor de atributo à escolha do jogador
 
 - `Elfo`: Arqueiros ágeis e cautelosos que vagam livremente pelos ermos e florestas.
-
-    +2 em Destreza, +2 em Sabedoria
+> +2 em Destreza, +2 em Sabedoria
 
 - `Halfling`: Nômades velozes e engenhosos, de estatura pequena, mas grande coragem.
-
-    +2 em Destreza, +2 em Carisma
-
-- `Draconato`: Guerreiros orgulhosos e honrados, nascidos do sangue de um deus dragão ancestral.
-
-    +2 em Força, +2 em Carisma
+> +2 em Destreza, +2 em Carisma
 
 ### Classes
 
 A classe do personagem representa o treinamento ou profissão do personagem e é sua maior fonte de habilidades.
 
-- `Guerreiro`:
+- `Guerreiro`: É muito resistente e possui uma habilidade excepcional para restringir os inimigos em combate corporal.
+> Pontos de Vida no 1° nível: 15 + valor de Constituição
+> Pontos de Vida por Nível: 6
+> Pulsos de Cura por Dia: 9 + modificador de Constituição
+
 - `Patrulheiro`:
 - `Ladino`: 
 - `Mago`:
