@@ -25,14 +25,13 @@ O Personagem consiste dos seguintes atributos:
 A raça do personagem trará diversas vantagens raciais a seu herói.
 
 - `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
-+2 num valor de atributo à escolha do jogador
+    +2 num valor de atributo à escolha do jogador
 
 - `Elfo`: Arqueiros ágeis e cautelosos que vagam livremente pelos ermos e florestas.
 
 - `Halfling`: Nômades velozes e engenhosos, de estatura pequena, mas grande coragem.
 
 - `Draconato`: Guerreiros orgulhosos e honrados, nascidos do sangue de um deus dragão ancestral.
-
     +2 em Força, +2 em Carisma
 
 ### Classes
