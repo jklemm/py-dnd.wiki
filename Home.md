@@ -2,6 +2,10 @@
 
 I'll write the specs and roadmad of the project here.
 
+### Sobre o jogo Dungeon and Dragons 4.0
+
+Pra quem não conhece ou quer conhecer mais, acesse: http://dnd4.wikia.com/wiki/D%26D4_Wiki
+
 ### Personagem
 
 O Personagem consiste dos seguintes atributos:
