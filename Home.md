@@ -46,9 +46,11 @@ A raça do personagem trará diversas vantagens raciais a seu herói.
 A classe do personagem representa o treinamento ou profissão do personagem e é sua maior fonte de habilidades.
 
 - `Guerreiro`: É muito resistente e possui uma habilidade excepcional para restringir os inimigos em combate corporal.
-> Pontos de Vida no 1° nível: 15 + valor de Constituição
-> Pontos de Vida por Nível: 6
-> Pulsos de Cura por Dia: 9 + modificador de Constituição
+```
+Pontos de Vida no 1° nível: 15 + valor de Constituição
+Pontos de Vida por Nível: 6
+Pulsos de Cura por Dia: 9 + modificador de Constituição
+```
 
 - `Patrulheiro`:
 - `Ladino`: 
