@@ -32,8 +32,10 @@ A raça do personagem trará diversas vantagens raciais a seu herói.
 > +2 num valor de atributo à escolha do jogador
 
 - `Elfo`: Arqueiros ágeis e cautelosos que vagam livremente pelos ermos e florestas.
-> +2 em Destreza
-> +2 em Sabedoria
+```
++2 em Destreza
++2 em Sabedoria
+```
 
 - `Halfling`: Nômades velozes e engenhosos, de estatura pequena, mas grande coragem.
 > +2 em Destreza
