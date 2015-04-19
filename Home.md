@@ -4,7 +4,27 @@ I'll write the specs and roadmad of the project here.
 
 ### Sobre o jogo Dungeon and Dragons 4.0
 
-Pra quem não conhece ou quer conhecer mais, acesse: http://dnd4.wikia.com/wiki/D%26D4_Wiki
+Pra quem não conhece ou quer conhecer mais:
+
+- [Dungeon and Dragons na Wikipedia](http://pt.wikipedia.org/wiki/Dungeons_%26_Dragons)
+- [Wikia em Inglês sobre o jogo](http://dnd4.wikia.com/wiki/D%26D4_Wiki)
+
+### Roadmap de Implementação
+
+Pretendo implementar no início somente as regras básicas do jogo, para progredir de modo correto.
+
+A ideia de criar este jogo é principalmente utilizar a técnica de desenvolvimento [TDD](https://www.google.com.br/search?q=TDD) (Orientado a Testes).
+
+Além do TDD, para manter uma boa organização e baixo acoplamento, será utilizado a ideia de arquitetura [The Clean Architecture](http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html) proposta por Uncle Bob.
+
+A ordem lógica a ser seguida para implementar é a seguinte:
+
+#### Casos de Uso
+1. Criar Lógica dos Dados D20
+2. Criar Personagem
+3. Criar Perícias,
+3. Criar Monstros
+4. Criar Lógica de Batalha 
 
 ### Personagem
 
