@@ -6,10 +6,10 @@ I'll write the specs and roadmad of the project here.
 
 Pra quem não conhece ou quer conhecer mais:
 
-- [Dungeon and Dragons na Wikipedia](http://pt.wikipedia.org/wiki/Dungeons_%26_Dragons)
-- [Wikia em Inglês sobre o jogo](http://dnd4.wikia.com/wiki/D%26D4_Wiki)
+- [Dungeon and Dragons on Wikipedia](http://en.wikipedia.org/wiki/Dungeons_%26_Dragons)
+- [Dungeon and Dragons on Wikia](http://dnd4.wikia.com/wiki/D%26D4_Wiki)
 
-### Roadmap de Implementação
+### Roadmap
 
 Pretendo implementar no início somente as regras básicas do jogo, para progredir de modo correto.
 
@@ -49,8 +49,10 @@ O Personagem consiste dos seguintes atributos:
 A raça do personagem trará diversas vantagens raciais a seu herói.
 
 - `Draconato`: Guerreiros orgulhosos e honrados, nascidos do sangue de um deus dragão ancestral.
-> +2 em Força
-> +2 em Carisma
+```
++2 em Força
++2 em Carisma
+```
 
 - `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
 > +2 num valor de atributo à escolha do jogador
@@ -62,8 +64,10 @@ A raça do personagem trará diversas vantagens raciais a seu herói.
 ```
 
 - `Halfling`: Nômades velozes e engenhosos, de estatura pequena, mas grande coragem.
-> +2 em Destreza
-> +2 em Carisma
+```
++2 em Destreza
++2 em Carisma
+```
 
 ### Classes
 
