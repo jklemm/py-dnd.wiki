@@ -67,6 +67,18 @@ magic items.*
 
 #### Ability Scores
 
+- `Strength`: *measures your character’s physical power. It’s important for most characters who fight hand-to-hand.*
+
+- `Constitution`: *represents your character’s health, stamina, and vital force. All characters benefit from a high Constitution score.*
+
+- `Dexterity`: *measures hand-eye coordination, agility, reflexes, and balance.*
+
+- `Intelligence`: *describes how well your character learns and reasons.*
+
+- `Wisdom`: *measures your common sense, perception, self-discipline, and empathy. Use to notice details, sense danger, and get a read on other people.*
+
+- `Charisma`: *measures your force of personality, persuasiveness, and leadership.*
+
 #### Races
 
 #### Classes
