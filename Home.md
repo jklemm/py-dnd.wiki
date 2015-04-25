@@ -1,85 +1,72 @@
 # py-dnd wiki
 
-I'll write the specs and roadmad of the project here.
+### About the game Dungeon and Dragons 4.0
 
-### Sobre o jogo Dungeon and Dragons 4.0
-
-Pra quem não conhece ou quer conhecer mais:
+Who don't know or have heard about Dungeon and Dragons? If you don't, read about:
 
 - [Dungeon and Dragons on Wikipedia](http://en.wikipedia.org/wiki/Dungeons_%26_Dragons)
 - [Dungeon and Dragons on Wikia](http://dnd4.wikia.com/wiki/D%26D4_Wiki)
 
 ### Roadmap
 
-Pretendo implementar no início somente as regras básicas do jogo, para progredir de modo correto.
+On the beginning, the idea is implement the Core Rules and Basics Mechanics of the game.
 
-A ideia de criar este jogo é principalmente utilizar a técnica de desenvolvimento [TDD](https://www.google.com.br/search?q=TDD) (Orientado a Testes).
+The idea behind this project is study and practice [TDD](https://www.google.com.br/search?q=TDD) - Test Driven Development.
 
-Além do TDD, para manter uma boa organização e baixo acoplamento, será utilizado a ideia de arquitetura [The Clean Architecture](http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html) proposta por Uncle Bob.
+Beyond TDD, to maintain a good organization e loose coupling, it will be used [The Clean Architecture](http://blog.8thlight.com/uncle-bob/2012/08/13/the-clean-architecture.html) written by Uncle Bob.
 
-A ordem lógica a ser seguida para implementar é a seguinte:
+The sequence of implementation:
 
-#### Casos de Uso
-1. Criar Lógica dos Dados D20
-2. Criar Personagem
-3. Criar Perícias,
-3. Criar Monstros
-4. Criar Lógica de Batalha 
+#### Use Cases
+1. Implement the Game Dice
+2. Implement Character Logic (Races, Classes, Skills, Feats, etc..)
+3. Implement Simple Monster
+4. Implement Battle Logic between a Character and a Monster
+5. Go on...
 
-### Personagem
+### Game Dice
 
-O Personagem consiste dos seguintes atributos:
+> The game uses polyhedral dice with different numbers of sides.
 
-#### Valores de Atributos
+> The different dice are referred to by the letter `d` followed by the number of sides: `d4`, `d6`, `d8`, `d10`, `d12`, and `d20`.
 
-- `Força`: Indica a potência física do personagem. É importante para a maioria dos personagens que se engaja diretamente em combate.
+> When you need to roll dice, the rules tell you how many dice to roll, what size they are, and what modifiers to add.
 
-- `Constituição`: Representa a saúde, vigor e energia vital do personagem.  Qualquer personagem se beneficia de um alto valor de Constituição.
+> For example, `3d8 + 5` means you roll three eight-sided dice and add 5 to the total.
+>
+> **D&D 4.0 - Player's Handbook - Chapter 1 - Page 8**
 
-- `Destreza`: Representa a coordenação, a pontaria, a agilidade, os reflexos e o equilíbrio do personagem.
+The idea is implement a way to simulate the roll of this polyhedral dices, using the D&D formula.
 
-- `Inteligência`: Define a velocidade de aprendizado e raciocínio do personagem.
+Using the book example, a `3d8 + 5` needs to result between `8` and `29`.
 
-- `Sabedoria`: Representa o bom senso, a percepção, a disciplina e a empatia do personagem.  O valor de Sabedoria é utilizado para perceber detalhes, pressentir ameaças e analisar as outras pessoas.
+### Character Creation
 
-- `Carisma`: Demonstra a força da personalidade, da persuasão, da liderança e da atração física do personagem.
+On D&D games, the character creation is a complex part, it has a heavy quantity of details to choose.  Some details need attention because are immutable while playing the game.
 
-### Raça
+A small analysis made by me:
 
-A raça do personagem trará diversas vantagens raciais a seu herói.
+#### Character
 
-- `Draconato`: Guerreiros orgulhosos e honrados, nascidos do sangue de um deus dragão ancestral.
-```
-+2 em Força
-+2 em Carisma
-```
+- `Race`: *offers several racial advantages to your character.*
 
-- `Humano`: Ambiciosos, determinados e pragmáticos - uma raça de heróis, e também de vilões.
-> +2 num valor de atributo à escolha do jogador
+- `Class`: *represents your training or profession, and it is the most important part of your character’s capabilities.*
 
-- `Elfo`: Arqueiros ágeis e cautelosos que vagam livremente pelos ermos e florestas.
-```
-+2 em Destreza
-+2 em Sabedoria
-```
+- `Ability Scores`: *describe the fundamental strengths of your body and mind. Your race adjusts the scores you generate, and different classes rely on different ability scores.*
 
-- `Halfling`: Nômades velozes e engenhosos, de estatura pequena, mas grande coragem.
-```
-+2 em Destreza
-+2 em Carisma
-```
+- `Skills`: *measure your ability to perform tasks such as jumping across chasms, hiding from observers, and identifying monsters.*
 
-### Classes
+- `Feats`: *natural advantages or special training you possess.*
 
-A classe do personagem representa o treinamento ou profissão do personagem e é sua maior fonte de habilidades.
+- `Powers`: *each character class offers a different selection of powers to choose from.*
 
-- `Guerreiro`: É muito resistente e possui uma habilidade excepcional para restringir os inimigos em combate corporal.
-```
-Pontos de Vida no 1° nível: 15 + valor de Constituição
-Pontos de Vida por Nível: 6
-Pulsos de Cura por Dia: 9 + modificador de Constituição
-```
+- `Equipment`: *Pick your character’s armor, weapons, implements, and basic adventuring gear.  At higher levels, you’ll be able to find and create 
+magic items.*
 
-- `Patrulheiro`:
-- `Ladino`: 
-- `Mago`:
+- `Calculate`: *Calculate your hit points, Armor Class and other defenses, initiative, attack bonuses, damage bonuses, and skill check bonuses.* **In theory, this part will be automatic after the game is done :)**
+
+#### Ability Scores
+
+#### Races
+
+#### Classes
