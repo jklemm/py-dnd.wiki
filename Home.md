@@ -81,4 +81,40 @@ magic items.*
 
 #### Races
 
+Race give ability score bonus.
+
+- `Deva`: *+2 Intelligence, +2 Wisdom*
+
+- `Dragonborn`: *+2 Strength, +2 Charisma*
+
+- `Dwarf`: *+2 Constitution, +2 Wisdom*
+
+- `Eladrin`: *+2 Dexterity, +2 Intelligence*
+
+- `Elf`: *+2 Dexterity, +2 Wisdom*
+
+- `Githzerai`: *+2 Wisdom, +2 Dexterity or Intelligence*
+
+- `Gnome`: *+2 Intelligence, +2 Charisma*
+
+- `Goliath`: *+2 Strength, +2 Constitution*
+
+- `Half-Elf`: *+2 Constitution, +2 Charisma*
+
+- `Halfling`: *+2 Dexterity, +2 Charisma*
+
+- `Half-Orc`: *+2 Strength, +2 Dexterity*
+
+- `Human`: *+2 to one ability score of your choice*
+
+- `Minotaur`: *+2 Strength, +2 Constitution or Wisdom*
+
+- `Shardmind`: *+2 Intelligence, +2 Wisdom or Charisma*
+
+- `Shifter`: *+2 Strength, +2 Wisdom*
+
+- `Tiefling`: *+2 Intelligence, +2 Charisma*
+
+- `Wilden`: *+2 Wisdom, +2 Constitution or Dexterity*
+
 #### Classes
