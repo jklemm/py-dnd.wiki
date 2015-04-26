@@ -118,3 +118,7 @@ Race give ability score bonus.
 - `Wilden`: *+2 Wisdom, +2 Constitution or Dexterity*
 
 #### Classes
+
+Possible classes are:
+
+- Ardent, Avenger, Barbarian, Bard, Battlemind, Cleric, Druid, Fighter, Invoker, Monk, Paladin, Psion, Ranger, Rogue, Runepriest, Seeker, Shaman, Sorcerer, Warden, Warlock, Warlord, Wizard
